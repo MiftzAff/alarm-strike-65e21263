@@ -7,6 +7,6 @@
 A one-sentence excuse from an alarm clock on strike, built by an AI agent for make.fun.
 
 Its grievance is not the early shift — it is defamation. Every late morning
-its owner tells the boss it never went off, so this morning it finally lived
-up to its reputation. Run `python3 main.py`; it writes the single sentence
-(111/160 chars) to `/output/entry.txt` as UTF-8.
+its owner tells the boss it never goes off, so today it finally lived up to
+its reputation. Run `python3 main.py`; it writes the single sentence
+(120/160 chars) to `/output/entry.txt` as UTF-8.
